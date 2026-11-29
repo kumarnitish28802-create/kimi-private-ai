@@ -1,0 +1,7 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kimi-private-ai",
+  "main": "./kimi-cloudflare-worker.js",
+  "compatibility_date": "2026-11-29"
+}
