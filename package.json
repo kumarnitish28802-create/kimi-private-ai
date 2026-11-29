@@ -1,0 +1,14 @@
+
+{
+  "name": "kimi-private-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted AI chat application on Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
+}
